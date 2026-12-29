@@ -1,11 +1,15 @@
-# DL_study_2024_winter
-[강의영상](https://www.youtube.com/playlist?list=PL1704OiR_xHDLrdV61nKF9O9KzmYuqWSD)
+# Deep learning seminar, winter 2024
+
+Slides and exercises for the deep learning seminar I led for new interns at the BCML Lab, Kwangwoon University. Weekly one-hour sessions covering CNNs, regularization and optimization, object detection, reinforcement learning, RNNs and GANs.
+
+- **Recordings (Korean):** [YouTube playlist](https://www.youtube.com/playlist?list=PL1704OiR_xHDLrdV61nKF9O9KzmYuqWSD)
+- **Slides and code in this repo:** [Lecture 0](Lecture0) (basics, Python), [Lecture 1](Lecture1) (CNN), [Lecture 2](Lecture2) (regularization, optimization), [Lecture 3](Lecture3) (backpropagation)
 
 시간 : 매주 수요일 16시~17시
 
 장소 : 새빛관 915호
 
-## Syllabus
+## Syllabus (Korean)
 ---
 ### [Meetup #0 OT & Course Overview](https://www.youtube.com/watch?v=jfkc8KUy7xk&t=2055s)
 - 연구실 연구 주제 소개
